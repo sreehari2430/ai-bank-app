@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: telegram-bot-service
+
+
+telegram:
+  bot:
+    username: YOUR_BOT_USERNAME
+    token: YOUR_BOT_TOKEN
+
+server:
+  port: 8081
